@@ -1,0 +1,18 @@
+# Enable Graphics Acceleration & Feature Hooks
+QT_EDITION = "opensource"
+DISTRO_FEATURES:append = " wayland opengl"
+
+# Inject Runtime Ecosystem Components
+IMAGE_INSTALL:append = " \
+    qtbase \
+    qtbase-plugins \
+    qtbase-qmlplugins \
+    qtdeclarative \
+    qtdeclarative-plugins \
+    qtdeclarative-qmlplugins \
+    qtdeclarative-tools \
+    qtwayland \
+    qtwayland-plugins \
+    qtwayland-qmlplugins \
+    gtk+3-demo \
+"
